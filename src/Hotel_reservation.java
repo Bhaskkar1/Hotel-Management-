@@ -20,7 +20,7 @@ while (i != 0) {
     i--; 
 }
 System.out.println();
-System.out.println("-------THANK YOU FOR USING HOTEL MANAGEMENT RESERVATION SYSTEM!!!--------");
+System.out.println("--------THANK YOU FOR USING HOTEL MANAGEMENT RESERVATION SYSTEM!!!--------");
         } catch (Exception e) {
             System.out.println(e.getMessage());
         }
